@@ -139,7 +139,7 @@ Pages プロジェクト名は `mp3-mid-psg-converter`、本番URLは <https://m
 
 - 音源・MIDI はブラウザ外へ出ません。通信は静的ファイルの取得だけです。
 - 実行時の外部フォント、CDN、解析 SDK はありません。
-- `public/_headers` で次のヘッダーを配信します: CSP（`wasm-unsafe-eval` を含む）、`X-Content-Type-Options: nosniff`、`Referrer-Policy: no-referrer`、`X-Frame-Options: DENY`、`Permissions-Policy`。
+- `public/_headers` で次のヘッダーを配信します: CSP（`wasm-unsafe-eval` とローカル WASM 読み込み用の `data:` を含む）、`X-Content-Type-Options: nosniff`、`Referrer-Policy: no-referrer`、`X-Frame-Options: DENY`、`Permissions-Policy`。
 - CSP により、このアプリのコード以外のスクリプトや外部への `connect` は実行できません。
 
 ## 制限事項
