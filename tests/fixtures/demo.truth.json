@@ -1,0 +1,1788 @@
+{
+  "melody": [
+    {
+      "pitch": 64,
+      "start": 0.0,
+      "end": 0.46
+    },
+    {
+      "pitch": 67,
+      "start": 0.5,
+      "end": 0.96
+    },
+    {
+      "pitch": 72,
+      "start": 1.0,
+      "end": 1.46
+    },
+    {
+      "pitch": 67,
+      "start": 1.5,
+      "end": 1.96
+    },
+    {
+      "pitch": 69,
+      "start": 2.0,
+      "end": 2.46
+    },
+    {
+      "pitch": 72,
+      "start": 2.5,
+      "end": 2.96
+    },
+    {
+      "pitch": 76,
+      "start": 3.0,
+      "end": 3.46
+    },
+    {
+      "pitch": 72,
+      "start": 3.5,
+      "end": 3.96
+    },
+    {
+      "pitch": 65,
+      "start": 4.0,
+      "end": 4.46
+    },
+    {
+      "pitch": 69,
+      "start": 4.5,
+      "end": 4.96
+    },
+    {
+      "pitch": 72,
+      "start": 5.0,
+      "end": 5.46
+    },
+    {
+      "pitch": 69,
+      "start": 5.5,
+      "end": 5.96
+    },
+    {
+      "pitch": 67,
+      "start": 6.0,
+      "end": 6.46
+    },
+    {
+      "pitch": 71,
+      "start": 6.5,
+      "end": 6.96
+    },
+    {
+      "pitch": 74,
+      "start": 7.0,
+      "end": 7.46
+    },
+    {
+      "pitch": 71,
+      "start": 7.5,
+      "end": 7.96
+    },
+    {
+      "pitch": 72,
+      "start": 8.0,
+      "end": 8.46
+    },
+    {
+      "pitch": 71,
+      "start": 8.5,
+      "end": 8.96
+    },
+    {
+      "pitch": 69,
+      "start": 9.0,
+      "end": 9.46
+    },
+    {
+      "pitch": 67,
+      "start": 9.5,
+      "end": 9.96
+    },
+    {
+      "pitch": 64,
+      "start": 10.0,
+      "end": 10.46
+    },
+    {
+      "pitch": 67,
+      "start": 10.5,
+      "end": 10.96
+    },
+    {
+      "pitch": 69,
+      "start": 11.0,
+      "end": 11.46
+    },
+    {
+      "pitch": 72,
+      "start": 11.5,
+      "end": 11.96
+    },
+    {
+      "pitch": 72,
+      "start": 12.0,
+      "end": 12.46
+    },
+    {
+      "pitch": 69,
+      "start": 12.5,
+      "end": 12.96
+    },
+    {
+      "pitch": 65,
+      "start": 13.0,
+      "end": 13.46
+    },
+    {
+      "pitch": 69,
+      "start": 13.5,
+      "end": 13.96
+    },
+    {
+      "pitch": 67,
+      "start": 14.0,
+      "end": 14.46
+    },
+    {
+      "pitch": 71,
+      "start": 14.5,
+      "end": 14.96
+    },
+    {
+      "pitch": 74,
+      "start": 15.0,
+      "end": 15.46
+    },
+    {
+      "pitch": 79,
+      "start": 15.5,
+      "end": 15.96
+    },
+    {
+      "pitch": 64,
+      "start": 16.0,
+      "end": 16.46
+    },
+    {
+      "pitch": 67,
+      "start": 16.5,
+      "end": 16.96
+    },
+    {
+      "pitch": 72,
+      "start": 17.0,
+      "end": 17.46
+    },
+    {
+      "pitch": 67,
+      "start": 17.5,
+      "end": 17.96
+    },
+    {
+      "pitch": 69,
+      "start": 18.0,
+      "end": 18.46
+    },
+    {
+      "pitch": 72,
+      "start": 18.5,
+      "end": 18.96
+    },
+    {
+      "pitch": 76,
+      "start": 19.0,
+      "end": 19.46
+    },
+    {
+      "pitch": 72,
+      "start": 19.5,
+      "end": 19.96
+    },
+    {
+      "pitch": 65,
+      "start": 20.0,
+      "end": 20.46
+    },
+    {
+      "pitch": 69,
+      "start": 20.5,
+      "end": 20.96
+    },
+    {
+      "pitch": 72,
+      "start": 21.0,
+      "end": 21.46
+    },
+    {
+      "pitch": 69,
+      "start": 21.5,
+      "end": 21.96
+    },
+    {
+      "pitch": 67,
+      "start": 22.0,
+      "end": 22.46
+    },
+    {
+      "pitch": 71,
+      "start": 22.5,
+      "end": 22.96
+    },
+    {
+      "pitch": 74,
+      "start": 23.0,
+      "end": 23.46
+    },
+    {
+      "pitch": 71,
+      "start": 23.5,
+      "end": 23.96
+    },
+    {
+      "pitch": 72,
+      "start": 24.0,
+      "end": 24.46
+    },
+    {
+      "pitch": 71,
+      "start": 24.5,
+      "end": 24.96
+    },
+    {
+      "pitch": 69,
+      "start": 25.0,
+      "end": 25.46
+    },
+    {
+      "pitch": 67,
+      "start": 25.5,
+      "end": 25.96
+    },
+    {
+      "pitch": 64,
+      "start": 26.0,
+      "end": 26.46
+    },
+    {
+      "pitch": 67,
+      "start": 26.5,
+      "end": 26.96
+    },
+    {
+      "pitch": 69,
+      "start": 27.0,
+      "end": 27.46
+    },
+    {
+      "pitch": 72,
+      "start": 27.5,
+      "end": 27.96
+    },
+    {
+      "pitch": 72,
+      "start": 28.0,
+      "end": 28.46
+    },
+    {
+      "pitch": 69,
+      "start": 28.5,
+      "end": 28.96
+    },
+    {
+      "pitch": 65,
+      "start": 29.0,
+      "end": 29.46
+    },
+    {
+      "pitch": 69,
+      "start": 29.5,
+      "end": 29.96
+    },
+    {
+      "pitch": 67,
+      "start": 30.0,
+      "end": 30.46
+    },
+    {
+      "pitch": 71,
+      "start": 30.5,
+      "end": 30.96
+    },
+    {
+      "pitch": 74,
+      "start": 31.0,
+      "end": 31.46
+    },
+    {
+      "pitch": 79,
+      "start": 31.5,
+      "end": 31.96
+    }
+  ],
+  "chords": [
+    {
+      "pitch": 60,
+      "start": 0.0,
+      "end": 2.0
+    },
+    {
+      "pitch": 64,
+      "start": 0.0,
+      "end": 2.0
+    },
+    {
+      "pitch": 67,
+      "start": 0.0,
+      "end": 2.0
+    },
+    {
+      "pitch": 57,
+      "start": 2.0,
+      "end": 4.0
+    },
+    {
+      "pitch": 60,
+      "start": 2.0,
+      "end": 4.0
+    },
+    {
+      "pitch": 64,
+      "start": 2.0,
+      "end": 4.0
+    },
+    {
+      "pitch": 57,
+      "start": 4.0,
+      "end": 6.0
+    },
+    {
+      "pitch": 60,
+      "start": 4.0,
+      "end": 6.0
+    },
+    {
+      "pitch": 65,
+      "start": 4.0,
+      "end": 6.0
+    },
+    {
+      "pitch": 55,
+      "start": 6.0,
+      "end": 8.0
+    },
+    {
+      "pitch": 59,
+      "start": 6.0,
+      "end": 8.0
+    },
+    {
+      "pitch": 62,
+      "start": 6.0,
+      "end": 8.0
+    },
+    {
+      "pitch": 60,
+      "start": 8.0,
+      "end": 10.0
+    },
+    {
+      "pitch": 64,
+      "start": 8.0,
+      "end": 10.0
+    },
+    {
+      "pitch": 67,
+      "start": 8.0,
+      "end": 10.0
+    },
+    {
+      "pitch": 57,
+      "start": 10.0,
+      "end": 12.0
+    },
+    {
+      "pitch": 60,
+      "start": 10.0,
+      "end": 12.0
+    },
+    {
+      "pitch": 64,
+      "start": 10.0,
+      "end": 12.0
+    },
+    {
+      "pitch": 57,
+      "start": 12.0,
+      "end": 14.0
+    },
+    {
+      "pitch": 60,
+      "start": 12.0,
+      "end": 14.0
+    },
+    {
+      "pitch": 65,
+      "start": 12.0,
+      "end": 14.0
+    },
+    {
+      "pitch": 55,
+      "start": 14.0,
+      "end": 16.0
+    },
+    {
+      "pitch": 59,
+      "start": 14.0,
+      "end": 16.0
+    },
+    {
+      "pitch": 62,
+      "start": 14.0,
+      "end": 16.0
+    },
+    {
+      "pitch": 60,
+      "start": 16.0,
+      "end": 18.0
+    },
+    {
+      "pitch": 64,
+      "start": 16.0,
+      "end": 18.0
+    },
+    {
+      "pitch": 67,
+      "start": 16.0,
+      "end": 18.0
+    },
+    {
+      "pitch": 57,
+      "start": 18.0,
+      "end": 20.0
+    },
+    {
+      "pitch": 60,
+      "start": 18.0,
+      "end": 20.0
+    },
+    {
+      "pitch": 64,
+      "start": 18.0,
+      "end": 20.0
+    },
+    {
+      "pitch": 57,
+      "start": 20.0,
+      "end": 22.0
+    },
+    {
+      "pitch": 60,
+      "start": 20.0,
+      "end": 22.0
+    },
+    {
+      "pitch": 65,
+      "start": 20.0,
+      "end": 22.0
+    },
+    {
+      "pitch": 55,
+      "start": 22.0,
+      "end": 24.0
+    },
+    {
+      "pitch": 59,
+      "start": 22.0,
+      "end": 24.0
+    },
+    {
+      "pitch": 62,
+      "start": 22.0,
+      "end": 24.0
+    },
+    {
+      "pitch": 60,
+      "start": 24.0,
+      "end": 26.0
+    },
+    {
+      "pitch": 64,
+      "start": 24.0,
+      "end": 26.0
+    },
+    {
+      "pitch": 67,
+      "start": 24.0,
+      "end": 26.0
+    },
+    {
+      "pitch": 57,
+      "start": 26.0,
+      "end": 28.0
+    },
+    {
+      "pitch": 60,
+      "start": 26.0,
+      "end": 28.0
+    },
+    {
+      "pitch": 64,
+      "start": 26.0,
+      "end": 28.0
+    },
+    {
+      "pitch": 57,
+      "start": 28.0,
+      "end": 30.0
+    },
+    {
+      "pitch": 60,
+      "start": 28.0,
+      "end": 30.0
+    },
+    {
+      "pitch": 65,
+      "start": 28.0,
+      "end": 30.0
+    },
+    {
+      "pitch": 55,
+      "start": 30.0,
+      "end": 32.0
+    },
+    {
+      "pitch": 59,
+      "start": 30.0,
+      "end": 32.0
+    },
+    {
+      "pitch": 62,
+      "start": 30.0,
+      "end": 32.0
+    }
+  ],
+  "bass": [
+    {
+      "pitch": 36,
+      "start": 0.0,
+      "end": 0.425
+    },
+    {
+      "pitch": 43,
+      "start": 0.5,
+      "end": 0.925
+    },
+    {
+      "pitch": 36,
+      "start": 1.0,
+      "end": 1.425
+    },
+    {
+      "pitch": 43,
+      "start": 1.5,
+      "end": 1.925
+    },
+    {
+      "pitch": 33,
+      "start": 2.0,
+      "end": 2.425
+    },
+    {
+      "pitch": 40,
+      "start": 2.5,
+      "end": 2.925
+    },
+    {
+      "pitch": 33,
+      "start": 3.0,
+      "end": 3.425
+    },
+    {
+      "pitch": 40,
+      "start": 3.5,
+      "end": 3.925
+    },
+    {
+      "pitch": 29,
+      "start": 4.0,
+      "end": 4.425
+    },
+    {
+      "pitch": 36,
+      "start": 4.5,
+      "end": 4.925
+    },
+    {
+      "pitch": 29,
+      "start": 5.0,
+      "end": 5.425
+    },
+    {
+      "pitch": 36,
+      "start": 5.5,
+      "end": 5.925
+    },
+    {
+      "pitch": 31,
+      "start": 6.0,
+      "end": 6.425
+    },
+    {
+      "pitch": 38,
+      "start": 6.5,
+      "end": 6.925
+    },
+    {
+      "pitch": 31,
+      "start": 7.0,
+      "end": 7.425
+    },
+    {
+      "pitch": 38,
+      "start": 7.5,
+      "end": 7.925
+    },
+    {
+      "pitch": 36,
+      "start": 8.0,
+      "end": 8.425
+    },
+    {
+      "pitch": 43,
+      "start": 8.5,
+      "end": 8.925
+    },
+    {
+      "pitch": 36,
+      "start": 9.0,
+      "end": 9.425
+    },
+    {
+      "pitch": 43,
+      "start": 9.5,
+      "end": 9.925
+    },
+    {
+      "pitch": 33,
+      "start": 10.0,
+      "end": 10.425
+    },
+    {
+      "pitch": 40,
+      "start": 10.5,
+      "end": 10.925
+    },
+    {
+      "pitch": 33,
+      "start": 11.0,
+      "end": 11.425
+    },
+    {
+      "pitch": 40,
+      "start": 11.5,
+      "end": 11.925
+    },
+    {
+      "pitch": 29,
+      "start": 12.0,
+      "end": 12.425
+    },
+    {
+      "pitch": 36,
+      "start": 12.5,
+      "end": 12.925
+    },
+    {
+      "pitch": 29,
+      "start": 13.0,
+      "end": 13.425
+    },
+    {
+      "pitch": 36,
+      "start": 13.5,
+      "end": 13.925
+    },
+    {
+      "pitch": 31,
+      "start": 14.0,
+      "end": 14.425
+    },
+    {
+      "pitch": 38,
+      "start": 14.5,
+      "end": 14.925
+    },
+    {
+      "pitch": 31,
+      "start": 15.0,
+      "end": 15.425
+    },
+    {
+      "pitch": 38,
+      "start": 15.5,
+      "end": 15.925
+    },
+    {
+      "pitch": 36,
+      "start": 16.0,
+      "end": 16.425
+    },
+    {
+      "pitch": 43,
+      "start": 16.5,
+      "end": 16.925
+    },
+    {
+      "pitch": 36,
+      "start": 17.0,
+      "end": 17.425
+    },
+    {
+      "pitch": 43,
+      "start": 17.5,
+      "end": 17.925
+    },
+    {
+      "pitch": 33,
+      "start": 18.0,
+      "end": 18.425
+    },
+    {
+      "pitch": 40,
+      "start": 18.5,
+      "end": 18.925
+    },
+    {
+      "pitch": 33,
+      "start": 19.0,
+      "end": 19.425
+    },
+    {
+      "pitch": 40,
+      "start": 19.5,
+      "end": 19.925
+    },
+    {
+      "pitch": 29,
+      "start": 20.0,
+      "end": 20.425
+    },
+    {
+      "pitch": 36,
+      "start": 20.5,
+      "end": 20.925
+    },
+    {
+      "pitch": 29,
+      "start": 21.0,
+      "end": 21.425
+    },
+    {
+      "pitch": 36,
+      "start": 21.5,
+      "end": 21.925
+    },
+    {
+      "pitch": 31,
+      "start": 22.0,
+      "end": 22.425
+    },
+    {
+      "pitch": 38,
+      "start": 22.5,
+      "end": 22.925
+    },
+    {
+      "pitch": 31,
+      "start": 23.0,
+      "end": 23.425
+    },
+    {
+      "pitch": 38,
+      "start": 23.5,
+      "end": 23.925
+    },
+    {
+      "pitch": 36,
+      "start": 24.0,
+      "end": 24.425
+    },
+    {
+      "pitch": 43,
+      "start": 24.5,
+      "end": 24.925
+    },
+    {
+      "pitch": 36,
+      "start": 25.0,
+      "end": 25.425
+    },
+    {
+      "pitch": 43,
+      "start": 25.5,
+      "end": 25.925
+    },
+    {
+      "pitch": 33,
+      "start": 26.0,
+      "end": 26.425
+    },
+    {
+      "pitch": 40,
+      "start": 26.5,
+      "end": 26.925
+    },
+    {
+      "pitch": 33,
+      "start": 27.0,
+      "end": 27.425
+    },
+    {
+      "pitch": 40,
+      "start": 27.5,
+      "end": 27.925
+    },
+    {
+      "pitch": 29,
+      "start": 28.0,
+      "end": 28.425
+    },
+    {
+      "pitch": 36,
+      "start": 28.5,
+      "end": 28.925
+    },
+    {
+      "pitch": 29,
+      "start": 29.0,
+      "end": 29.425
+    },
+    {
+      "pitch": 36,
+      "start": 29.5,
+      "end": 29.925
+    },
+    {
+      "pitch": 31,
+      "start": 30.0,
+      "end": 30.425
+    },
+    {
+      "pitch": 38,
+      "start": 30.5,
+      "end": 30.925
+    },
+    {
+      "pitch": 31,
+      "start": 31.0,
+      "end": 31.425
+    },
+    {
+      "pitch": 38,
+      "start": 31.5,
+      "end": 31.925
+    }
+  ],
+  "drums": [
+    {
+      "type": "kick",
+      "start": 0.0
+    },
+    {
+      "type": "kick",
+      "start": 0.5
+    },
+    {
+      "type": "snare",
+      "start": 0.5
+    },
+    {
+      "type": "kick",
+      "start": 1.0
+    },
+    {
+      "type": "kick",
+      "start": 1.5
+    },
+    {
+      "type": "snare",
+      "start": 1.5
+    },
+    {
+      "type": "hat",
+      "start": 0.0
+    },
+    {
+      "type": "hat",
+      "start": 0.25
+    },
+    {
+      "type": "hat",
+      "start": 0.5
+    },
+    {
+      "type": "hat",
+      "start": 0.75
+    },
+    {
+      "type": "hat",
+      "start": 1.0
+    },
+    {
+      "type": "hat",
+      "start": 1.25
+    },
+    {
+      "type": "hat",
+      "start": 1.5
+    },
+    {
+      "type": "hat",
+      "start": 1.75
+    },
+    {
+      "type": "kick",
+      "start": 2.0
+    },
+    {
+      "type": "kick",
+      "start": 2.5
+    },
+    {
+      "type": "snare",
+      "start": 2.5
+    },
+    {
+      "type": "kick",
+      "start": 3.0
+    },
+    {
+      "type": "kick",
+      "start": 3.5
+    },
+    {
+      "type": "snare",
+      "start": 3.5
+    },
+    {
+      "type": "hat",
+      "start": 2.0
+    },
+    {
+      "type": "hat",
+      "start": 2.25
+    },
+    {
+      "type": "hat",
+      "start": 2.5
+    },
+    {
+      "type": "hat",
+      "start": 2.75
+    },
+    {
+      "type": "hat",
+      "start": 3.0
+    },
+    {
+      "type": "hat",
+      "start": 3.25
+    },
+    {
+      "type": "hat",
+      "start": 3.5
+    },
+    {
+      "type": "hat",
+      "start": 3.75
+    },
+    {
+      "type": "kick",
+      "start": 4.0
+    },
+    {
+      "type": "kick",
+      "start": 4.5
+    },
+    {
+      "type": "snare",
+      "start": 4.5
+    },
+    {
+      "type": "kick",
+      "start": 5.0
+    },
+    {
+      "type": "kick",
+      "start": 5.5
+    },
+    {
+      "type": "snare",
+      "start": 5.5
+    },
+    {
+      "type": "hat",
+      "start": 4.0
+    },
+    {
+      "type": "hat",
+      "start": 4.25
+    },
+    {
+      "type": "hat",
+      "start": 4.5
+    },
+    {
+      "type": "hat",
+      "start": 4.75
+    },
+    {
+      "type": "hat",
+      "start": 5.0
+    },
+    {
+      "type": "hat",
+      "start": 5.25
+    },
+    {
+      "type": "hat",
+      "start": 5.5
+    },
+    {
+      "type": "hat",
+      "start": 5.75
+    },
+    {
+      "type": "kick",
+      "start": 6.0
+    },
+    {
+      "type": "kick",
+      "start": 6.5
+    },
+    {
+      "type": "snare",
+      "start": 6.5
+    },
+    {
+      "type": "kick",
+      "start": 7.0
+    },
+    {
+      "type": "kick",
+      "start": 7.5
+    },
+    {
+      "type": "snare",
+      "start": 7.5
+    },
+    {
+      "type": "hat",
+      "start": 6.0
+    },
+    {
+      "type": "hat",
+      "start": 6.25
+    },
+    {
+      "type": "hat",
+      "start": 6.5
+    },
+    {
+      "type": "hat",
+      "start": 6.75
+    },
+    {
+      "type": "hat",
+      "start": 7.0
+    },
+    {
+      "type": "hat",
+      "start": 7.25
+    },
+    {
+      "type": "hat",
+      "start": 7.5
+    },
+    {
+      "type": "hat",
+      "start": 7.75
+    },
+    {
+      "type": "kick",
+      "start": 8.0
+    },
+    {
+      "type": "kick",
+      "start": 8.5
+    },
+    {
+      "type": "snare",
+      "start": 8.5
+    },
+    {
+      "type": "kick",
+      "start": 9.0
+    },
+    {
+      "type": "kick",
+      "start": 9.5
+    },
+    {
+      "type": "snare",
+      "start": 9.5
+    },
+    {
+      "type": "hat",
+      "start": 8.0
+    },
+    {
+      "type": "hat",
+      "start": 8.25
+    },
+    {
+      "type": "hat",
+      "start": 8.5
+    },
+    {
+      "type": "hat",
+      "start": 8.75
+    },
+    {
+      "type": "hat",
+      "start": 9.0
+    },
+    {
+      "type": "hat",
+      "start": 9.25
+    },
+    {
+      "type": "hat",
+      "start": 9.5
+    },
+    {
+      "type": "hat",
+      "start": 9.75
+    },
+    {
+      "type": "kick",
+      "start": 10.0
+    },
+    {
+      "type": "kick",
+      "start": 10.5
+    },
+    {
+      "type": "snare",
+      "start": 10.5
+    },
+    {
+      "type": "kick",
+      "start": 11.0
+    },
+    {
+      "type": "kick",
+      "start": 11.5
+    },
+    {
+      "type": "snare",
+      "start": 11.5
+    },
+    {
+      "type": "hat",
+      "start": 10.0
+    },
+    {
+      "type": "hat",
+      "start": 10.25
+    },
+    {
+      "type": "hat",
+      "start": 10.5
+    },
+    {
+      "type": "hat",
+      "start": 10.75
+    },
+    {
+      "type": "hat",
+      "start": 11.0
+    },
+    {
+      "type": "hat",
+      "start": 11.25
+    },
+    {
+      "type": "hat",
+      "start": 11.5
+    },
+    {
+      "type": "hat",
+      "start": 11.75
+    },
+    {
+      "type": "kick",
+      "start": 12.0
+    },
+    {
+      "type": "kick",
+      "start": 12.5
+    },
+    {
+      "type": "snare",
+      "start": 12.5
+    },
+    {
+      "type": "kick",
+      "start": 13.0
+    },
+    {
+      "type": "kick",
+      "start": 13.5
+    },
+    {
+      "type": "snare",
+      "start": 13.5
+    },
+    {
+      "type": "hat",
+      "start": 12.0
+    },
+    {
+      "type": "hat",
+      "start": 12.25
+    },
+    {
+      "type": "hat",
+      "start": 12.5
+    },
+    {
+      "type": "hat",
+      "start": 12.75
+    },
+    {
+      "type": "hat",
+      "start": 13.0
+    },
+    {
+      "type": "hat",
+      "start": 13.25
+    },
+    {
+      "type": "hat",
+      "start": 13.5
+    },
+    {
+      "type": "hat",
+      "start": 13.75
+    },
+    {
+      "type": "kick",
+      "start": 14.0
+    },
+    {
+      "type": "kick",
+      "start": 14.5
+    },
+    {
+      "type": "snare",
+      "start": 14.5
+    },
+    {
+      "type": "kick",
+      "start": 15.0
+    },
+    {
+      "type": "kick",
+      "start": 15.5
+    },
+    {
+      "type": "snare",
+      "start": 15.5
+    },
+    {
+      "type": "hat",
+      "start": 14.0
+    },
+    {
+      "type": "hat",
+      "start": 14.25
+    },
+    {
+      "type": "hat",
+      "start": 14.5
+    },
+    {
+      "type": "hat",
+      "start": 14.75
+    },
+    {
+      "type": "hat",
+      "start": 15.0
+    },
+    {
+      "type": "hat",
+      "start": 15.25
+    },
+    {
+      "type": "hat",
+      "start": 15.5
+    },
+    {
+      "type": "hat",
+      "start": 15.75
+    },
+    {
+      "type": "kick",
+      "start": 16.0
+    },
+    {
+      "type": "kick",
+      "start": 16.5
+    },
+    {
+      "type": "snare",
+      "start": 16.5
+    },
+    {
+      "type": "kick",
+      "start": 17.0
+    },
+    {
+      "type": "kick",
+      "start": 17.5
+    },
+    {
+      "type": "snare",
+      "start": 17.5
+    },
+    {
+      "type": "hat",
+      "start": 16.0
+    },
+    {
+      "type": "hat",
+      "start": 16.25
+    },
+    {
+      "type": "hat",
+      "start": 16.5
+    },
+    {
+      "type": "hat",
+      "start": 16.75
+    },
+    {
+      "type": "hat",
+      "start": 17.0
+    },
+    {
+      "type": "hat",
+      "start": 17.25
+    },
+    {
+      "type": "hat",
+      "start": 17.5
+    },
+    {
+      "type": "hat",
+      "start": 17.75
+    },
+    {
+      "type": "kick",
+      "start": 18.0
+    },
+    {
+      "type": "kick",
+      "start": 18.5
+    },
+    {
+      "type": "snare",
+      "start": 18.5
+    },
+    {
+      "type": "kick",
+      "start": 19.0
+    },
+    {
+      "type": "kick",
+      "start": 19.5
+    },
+    {
+      "type": "snare",
+      "start": 19.5
+    },
+    {
+      "type": "hat",
+      "start": 18.0
+    },
+    {
+      "type": "hat",
+      "start": 18.25
+    },
+    {
+      "type": "hat",
+      "start": 18.5
+    },
+    {
+      "type": "hat",
+      "start": 18.75
+    },
+    {
+      "type": "hat",
+      "start": 19.0
+    },
+    {
+      "type": "hat",
+      "start": 19.25
+    },
+    {
+      "type": "hat",
+      "start": 19.5
+    },
+    {
+      "type": "hat",
+      "start": 19.75
+    },
+    {
+      "type": "kick",
+      "start": 20.0
+    },
+    {
+      "type": "kick",
+      "start": 20.5
+    },
+    {
+      "type": "snare",
+      "start": 20.5
+    },
+    {
+      "type": "kick",
+      "start": 21.0
+    },
+    {
+      "type": "kick",
+      "start": 21.5
+    },
+    {
+      "type": "snare",
+      "start": 21.5
+    },
+    {
+      "type": "hat",
+      "start": 20.0
+    },
+    {
+      "type": "hat",
+      "start": 20.25
+    },
+    {
+      "type": "hat",
+      "start": 20.5
+    },
+    {
+      "type": "hat",
+      "start": 20.75
+    },
+    {
+      "type": "hat",
+      "start": 21.0
+    },
+    {
+      "type": "hat",
+      "start": 21.25
+    },
+    {
+      "type": "hat",
+      "start": 21.5
+    },
+    {
+      "type": "hat",
+      "start": 21.75
+    },
+    {
+      "type": "kick",
+      "start": 22.0
+    },
+    {
+      "type": "kick",
+      "start": 22.5
+    },
+    {
+      "type": "snare",
+      "start": 22.5
+    },
+    {
+      "type": "kick",
+      "start": 23.0
+    },
+    {
+      "type": "kick",
+      "start": 23.5
+    },
+    {
+      "type": "snare",
+      "start": 23.5
+    },
+    {
+      "type": "hat",
+      "start": 22.0
+    },
+    {
+      "type": "hat",
+      "start": 22.25
+    },
+    {
+      "type": "hat",
+      "start": 22.5
+    },
+    {
+      "type": "hat",
+      "start": 22.75
+    },
+    {
+      "type": "hat",
+      "start": 23.0
+    },
+    {
+      "type": "hat",
+      "start": 23.25
+    },
+    {
+      "type": "hat",
+      "start": 23.5
+    },
+    {
+      "type": "hat",
+      "start": 23.75
+    },
+    {
+      "type": "kick",
+      "start": 24.0
+    },
+    {
+      "type": "kick",
+      "start": 24.5
+    },
+    {
+      "type": "snare",
+      "start": 24.5
+    },
+    {
+      "type": "kick",
+      "start": 25.0
+    },
+    {
+      "type": "kick",
+      "start": 25.5
+    },
+    {
+      "type": "snare",
+      "start": 25.5
+    },
+    {
+      "type": "hat",
+      "start": 24.0
+    },
+    {
+      "type": "hat",
+      "start": 24.25
+    },
+    {
+      "type": "hat",
+      "start": 24.5
+    },
+    {
+      "type": "hat",
+      "start": 24.75
+    },
+    {
+      "type": "hat",
+      "start": 25.0
+    },
+    {
+      "type": "hat",
+      "start": 25.25
+    },
+    {
+      "type": "hat",
+      "start": 25.5
+    },
+    {
+      "type": "hat",
+      "start": 25.75
+    },
+    {
+      "type": "kick",
+      "start": 26.0
+    },
+    {
+      "type": "kick",
+      "start": 26.5
+    },
+    {
+      "type": "snare",
+      "start": 26.5
+    },
+    {
+      "type": "kick",
+      "start": 27.0
+    },
+    {
+      "type": "kick",
+      "start": 27.5
+    },
+    {
+      "type": "snare",
+      "start": 27.5
+    },
+    {
+      "type": "hat",
+      "start": 26.0
+    },
+    {
+      "type": "hat",
+      "start": 26.25
+    },
+    {
+      "type": "hat",
+      "start": 26.5
+    },
+    {
+      "type": "hat",
+      "start": 26.75
+    },
+    {
+      "type": "hat",
+      "start": 27.0
+    },
+    {
+      "type": "hat",
+      "start": 27.25
+    },
+    {
+      "type": "hat",
+      "start": 27.5
+    },
+    {
+      "type": "hat",
+      "start": 27.75
+    },
+    {
+      "type": "kick",
+      "start": 28.0
+    },
+    {
+      "type": "kick",
+      "start": 28.5
+    },
+    {
+      "type": "snare",
+      "start": 28.5
+    },
+    {
+      "type": "kick",
+      "start": 29.0
+    },
+    {
+      "type": "kick",
+      "start": 29.5
+    },
+    {
+      "type": "snare",
+      "start": 29.5
+    },
+    {
+      "type": "hat",
+      "start": 28.0
+    },
+    {
+      "type": "hat",
+      "start": 28.25
+    },
+    {
+      "type": "hat",
+      "start": 28.5
+    },
+    {
+      "type": "hat",
+      "start": 28.75
+    },
+    {
+      "type": "hat",
+      "start": 29.0
+    },
+    {
+      "type": "hat",
+      "start": 29.25
+    },
+    {
+      "type": "hat",
+      "start": 29.5
+    },
+    {
+      "type": "hat",
+      "start": 29.75
+    },
+    {
+      "type": "kick",
+      "start": 30.0
+    },
+    {
+      "type": "kick",
+      "start": 30.5
+    },
+    {
+      "type": "snare",
+      "start": 30.5
+    },
+    {
+      "type": "kick",
+      "start": 31.0
+    },
+    {
+      "type": "kick",
+      "start": 31.5
+    },
+    {
+      "type": "snare",
+      "start": 31.5
+    },
+    {
+      "type": "hat",
+      "start": 30.0
+    },
+    {
+      "type": "hat",
+      "start": 30.25
+    },
+    {
+      "type": "hat",
+      "start": 30.5
+    },
+    {
+      "type": "hat",
+      "start": 30.75
+    },
+    {
+      "type": "hat",
+      "start": 31.0
+    },
+    {
+      "type": "hat",
+      "start": 31.25
+    },
+    {
+      "type": "hat",
+      "start": 31.5
+    },
+    {
+      "type": "hat",
+      "start": 31.75
+    }
+  ],
+  "tempo": 120,
+  "duration": 32.0
+}

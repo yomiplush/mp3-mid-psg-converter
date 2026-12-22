@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="MP3をブラウザ内で採譜してMIDIにし、MSX AY-3-8910の3声PSGに編曲してWAV/MP3/OGGへ書き出すツール。音源はアップロードされません。">
+  <title>MP3 → MIDI → PSG｜ブラウザで動くMSX風3声コンバーター</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <div class="backdrop" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">AY</div>
+      <div>
+        <p class="eyebrow">BROWSER LOCAL · AY-3-8910</p>
+        <h1>MP3 <span class="arrow">→</span> MIDI <span class="arrow">→</span> PSG</h1>
+      </div>
+    </div>
+    <div class="header-side">
+      <span class="privacy-badge"><span class="lock-dot" aria-hidden="true"></span>このブラウザ内で処理</span>
+      <p class="tagline">主旋律を採譜して、MSX風の3声に編曲。音源はどこにも送信されません。</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel" id="upload-section" aria-labelledby="upload-title">
+      <div class="panel-head">
+        <span class="step">01</span>
+        <div>
+          <h2 id="upload-title">曲を選ぶ</h2>
+          <p>MP3 / WAV / FLAC / OGG / M4A / MIDI　・　既定は30秒試聴　・　音源はアップロードされません</p>
+        </div>
+      </div>
+      <label class="dropzone" id="dropzone" for="file-input">
+        <input id="file-input" class="visually-hidden" type="file"
+               accept=".mp3,.wav,.flac,.ogg,.m4a,.aac,.opus,.aif,.aiff,.mid,.midi">
+        <span class="drop-icon" aria-hidden="true">⇪</span>
+        <span class="drop-title">ここにドロップ、またはクリックして選択</span>
+        <span class="drop-sub">音源ファイルをそのまま使えます</span>
+      </label>
+      <p class="status-line" id="upload-status" role="status" aria-live="polite"></p>
+      <div class="file-meta" id="file-meta" hidden>
+        <div><span class="meta-label">ファイル</span><strong id="meta-name">—</strong></div>
+        <div><span class="meta-label">長さ</span><strong id="meta-duration">—</strong></div>
+        <div><span class="meta-label">形式</span><strong id="meta-kind">—</strong></div>
+        <button class="link-button" id="reset-button" type="button">別の曲を選ぶ</button>
+      </div>
+    </section>
+
+    <section class="panel" id="range-section" aria-labelledby="range-title" hidden>
+      <div class="panel-head">
+        <span class="step">02</span>
+        <div>
+          <h2 id="range-title">範囲を決める</h2>
+          <p>波形をドラッグ。開始位置と長さは数値でも指定できます</p>
+        </div>
+      </div>
+      <div class="wave-wrap">
+        <canvas id="waveform" class="canvas wave" width="1200" height="180" tabindex="0"
+                role="img" aria-label="音声の波形。ドラッグで変換する範囲を指定します"></canvas>
+        <p class="hint" id="range-hint">範囲をドラッグ。端をつかむと長さを調整できます。Shift+ドラッグで選択範囲を移動。矢印キーでも開始位置を移動できます。</p>
+      </div>
+      <div class="range-controls">
+        <label class="field">開始位置 <span class="unit">秒</span>
+          <input id="start-input" type="number" min="0" step="0.1" value="0" inputmode="decimal">
+        </label>
+        <label class="field">長さ <span class="unit">秒</span>
+          <input id="duration-input" type="number" min="0.25" step="0.5" value="30" inputmode="decimal">
+        </label>
+        <label class="field">プリセット
+          <select id="preset-select">
+            <option value="msx">MSX風（標準）</option>
+            <option value="msx-high">MSX風（高音）</option>
+            <option value="msx-soft">MSX風（おだやか）</option>
+          </select>
+        </label>
+        <details class="octave">
+          <summary>オクターブ調整</summary>
+          <div class="octave-grid">
+            <label class="field">主旋律
+              <select id="melody-octave">
+                <option value="0">そのまま</option>
+                <option value="12">+1オクターブ</option>
+                <option value="-12">−1オクターブ</option>
+              </select>
+            </label>
+            <label class="field">伴奏
+              <select id="harmony-octave">
+                <option value="0">そのまま</option>
+                <option value="12">+1オクターブ</option>
+                <option value="-12">−1オクターブ</option>
+              </select>
+            </label>
+            <label class="field">ベース
+              <select id="bass-octave">
+                <option value="0">そのまま</option>
+                <option value="12">+1オクターブ</option>
+                <option value="-12">−1オクターブ</option>
+              </select>
+            </label>
+          </div>
+        </details>
+      </div>
+      <div class="source-audio" id="source-audio-wrap" hidden>
+        <span class="source-label">原曲を聴く</span>
+        <audio id="audio-source" controls preload="metadata"></audio>
+      </div>
+      <div class="actions">
+        <div class="check-group">
+          <label class="check"><input id="mp3-check" type="checkbox" checked> MP3も書き出す</label>
+          <label class="check"><input id="ogg-check" type="checkbox" checked> OGGも書き出す</label>
+        </div>
+        <button class="primary" id="convert-button" type="button">変換する</button>
+      </div>
+    </section>
+
+    <section class="panel progress-panel" id="progress-section" aria-labelledby="progress-title" hidden>
+      <div class="progress-head">
+        <h2 id="progress-title">変換中</h2>
+        <div class="progress-actions">
+          <button class="ghost-button" id="cancel-button" type="button">中止</button>
+          <span id="progress-percent">0%</span>
+        </div>
+      </div>
+      <div class="progress-track" id="progress-bar-outer" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="変換の進捗">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+      <p class="status-line" id="progress-message" role="status" aria-live="polite"></p>
+      <div class="error-box" id="error-box" role="alert" hidden></div>
+    </section>
+
+    <section class="panel results" id="results" aria-labelledby="results-title" hidden>
+      <div class="results-head">
+        <div class="panel-head">
+          <span class="step">03</span>
+          <div>
+            <h2 id="results-title">持ち帰る</h2>
+            <p id="results-subtitle">採譜・編曲・音源をそれぞれ確認できます</p>
+          </div>
+        </div>
+      </div>
+      <div class="tabs" role="tablist" aria-label="成果物の種類">
+        <button class="tab" id="tab-btn-original" role="tab" type="button" aria-controls="tab-original" aria-selected="true">採譜 MIDI</button>
+        <button class="tab" id="tab-btn-arranged" role="tab" type="button" aria-controls="tab-arranged" aria-selected="false" tabindex="-1">編曲 3声</button>
+        <button class="tab" id="tab-btn-psg" role="tab" type="button" aria-controls="tab-psg" aria-selected="false" tabindex="-1">PSG 音源</button>
+        <button class="tab" id="tab-btn-report" role="tab" type="button" aria-controls="tab-report" aria-selected="false" tabindex="-1">レポート</button>
+      </div>
+
+      <div class="tab-panel" id="tab-original" role="tabpanel" aria-labelledby="tab-btn-original">
+        <div class="subhead">
+          <h3>original.mid</h3>
+          <p>自動採譜。テンポと拍位置を保持しています</p>
+        </div>
+        <canvas id="roll-original" class="canvas roll" width="1200" height="340" role="img" aria-label="採譜結果のピアノロール"></canvas>
+        <div class="legend">
+          <span><i class="dot melody"></i>主旋律</span>
+          <span><i class="dot harmony"></i>伴奏</span>
+          <span><i class="dot bass"></i>ベース</span>
+          <span><i class="dot percussion"></i>打楽器</span>
+        </div>
+        <div class="download-row" id="downloads-original"></div>
+      </div>
+
+      <div class="tab-panel" id="tab-arranged" role="tabpanel" aria-labelledby="tab-btn-arranged" hidden>
+        <div class="subhead">
+          <h3>arranged.psg.mid</h3>
+          <p>A＝主旋律、B＝伴奏、C＝ベース。共有ノイズはC/Bの空きへ</p>
+        </div>
+        <canvas id="roll-arranged" class="canvas roll" width="1200" height="340" role="img" aria-label="3声編曲のピアノロール"></canvas>
+        <div class="legend">
+          <span><i class="dot ch-a"></i>A 主旋律</span>
+          <span><i class="dot ch-b"></i>B 伴奏</span>
+          <span><i class="dot ch-c"></i>C ベース</span>
+          <span><i class="dot noise"></i>ノイズ</span>
+        </div>
+        <div class="stat-grid" id="arrangement-summary"></div>
+        <div class="download-row" id="downloads-arranged"></div>
+      </div>
+
+      <div class="tab-panel" id="tab-psg" role="tabpanel" aria-labelledby="tab-btn-psg" hidden>
+        <div class="subhead">
+          <h3>PSG 演奏</h3>
+          <p>AY-3-8910 の矩形波・共有ノイズを8倍オーバーサンプリングで合成</p>
+        </div>
+        <div class="player-card">
+          <audio id="audio-preview" controls preload="metadata"></audio>
+        </div>
+        <div class="download-row" id="downloads-psg"></div>
+        <div class="checks" id="checks-list"></div>
+      </div>
+
+      <div class="tab-panel" id="tab-report" role="tabpanel" aria-labelledby="tab-btn-report" hidden>
+        <div class="report" id="report-body"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>採譜・編曲・PSG合成・音声エンコードは、すべてこのブラウザ内で実行されます。アップロード先のサーバーはありません。</p>
+  </footer>
+  <noscript><p class="noscript">このツールは JavaScript と WebAssembly を使ってブラウザ内で処理します。JavaScript を有効にしてください。</p></noscript>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+{
+  "name": "mp3-mid-psg-converter",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "deploy": "npm run build && npx --yes wrangler@latest pages deploy dist --project-name mp3-mid-psg-converter --branch main"
+  },
+  "dependencies": {
+    "wasm-media-encoders": "^0.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=20.19"
+  },
+  "description": "Browser-local MP3 -> MIDI -> MSX AY-3-8910 PSG converter"
+}
