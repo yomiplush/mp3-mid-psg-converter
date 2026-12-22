@@ -2,8 +2,9 @@
 
 MP3 などの音源を **ブラウザの中だけ** で採譜し、MIDI・MSX 風の AY-3-8910 3声 PSG・PSG 音源へ変換するツールです。音源ファイルはサーバーへ送信しません。解析、MIDI 書き出し、編曲、PSG 合成、WAV / MP3 / OGG エンコードまで、すべてクライアント側の JavaScript / WebAssembly で実行します。
 
-- 公開 URL: <https://mp3-mid-psg-converter.pages.dev/>
-- カスタムドメイン: `mp3-mid-psg-converter.yomiplush.dev`（Cloudflare Pages の Custom domains で手動割当て。現在は未設定）
+- 公開 URL: <https://mp3-mid-psg-converter.yomiplush.dev/>
+- Cloudflare Pages 既定 URL: <https://mp3-mid-psg-converter.pages.dev/>
+- カスタムドメイン: `mp3-mid-psg-converter.yomiplush.dev`（Cloudflare Pages / ゾーン `yomiplush.dev` で設定済み）
 - リポジトリ: <https://github.com/yomiplush/mp3-mid-psg-converter>
 
 ![デスクトップ版 UI](docs/ui-desktop.png)
@@ -98,7 +99,7 @@ npm run preview   # dist をローカル配信
 
 - 30 個の Vitest テスト: 定数、FFT、MIDI の往復、PSG 編曲、波形合成、採譜、コード推定、WASM エンコード、パイプライン全体。
 - `tests/fixtures/` の 30 秒合成デモ（22.05 kHz WAV）で、主旋律 59 音 / 伴奏 45 音 / ベース 60 音 / 打楽器 44 音、C–Am–F–G の 4 小節進行を確認しています。
-- 開発時の追加確認として、Playwright (Chromium) でデスクトップ 1280×1000 とモバイル 390×844 の実ブラウザ変換を行い、コンソールエラーなし・横スクロールなし・MIDI / WAV / MP3 / OGG の生成を確認しました。
+- 開発時の追加確認として、Playwright (Chromium) でデスクトップ 1280×1000 とモバイル 390×844 の実ブラウザ変換を行い、アプリ由来のコンソールエラーなし・横スクロールなし・MIDI / WAV / MP3 / OGG の生成を確認しました。カスタムドメインでは Cloudflare の Web Analytics タグが CSP でブロックされるため、開発者ツールにその CSP 違反だけが表示されます。
 - CI（GitHub Actions）で `npm test` と `npm run build` を実行します。
 
 ## Cloudflare Pages へのデプロイ
@@ -119,7 +120,7 @@ npm run build
 npx wrangler pages deploy dist --project-name mp3-mid-psg-converter --branch main
 ```
 
-Pages プロジェクト名は `mp3-mid-psg-converter`、本番URLは <https://mp3-mid-psg-converter.pages.dev/> です。
+Pages プロジェクト名は `mp3-mid-psg-converter`、本番URLは <https://mp3-mid-psg-converter.pages.dev/>、カスタムドメインは <https://mp3-mid-psg-converter.yomiplush.dev/> です。
 
 ### Cloudflare Pages の Git 連携を使う場合
 
@@ -131,14 +132,22 @@ Pages プロジェクト名は `mp3-mid-psg-converter`、本番URLは <https://m
 
 ### カスタムドメイン
 
-`mp3-mid-psg-converter.yomiplush.dev` は **手動で割り当てる前提** で、デプロイ時点では設定していません。Cloudflare ダッシュボードの
-**Workers & Pages → mp3-mid-psg-converter → Custom domains → Set up a custom domain**
-で `mp3-mid-psg-converter.yomiplush.dev` を追加してください。`yomiplush.dev` が同じ Cloudflare アカウントのゾーンなら、必要な DNS レコードが案内されます。
+`mp3-mid-psg-converter.yomiplush.dev` は Cloudflare Pages のカスタムドメインとして設定済みです。`yomiplush.dev` は同じ Cloudflare アカウントのゾーンにあり、Pages がプロキシ有効の CNAME を自動構成します。
+
+もしまだ解決できない場合は、次の順で確認してください。
+
+```bash
+dig @1.1.1.1 mp3-mid-psg-converter.yomiplush.dev A
+curl -I https://mp3-mid-psg-converter.yomiplush.dev/
+```
+
+初回追加直後は DNS のネガティブキャッシュで一時的に引けないことがあります。ローカルの split DNS を経由する環境では、`sudo resolvectl flush-caches` とブラウザの DNS キャッシュ消去（`chrome://net-internals/#dns`）も試してください。
 
 ## セキュリティ / プライバシー
 
 - 音源・MIDI はブラウザ外へ出ません。通信は静的ファイルの取得だけです。
-- 実行時の外部フォント、CDN、解析 SDK はありません。
+- アプリ自身は外部フォント、CDN、解析 SDK を読み込みません。
+- Cloudflare ゾーン側で Web Analytics の自動挿入が有効な場合、カスタムドメインではエッジが `static.cloudflareinsights.com` のタグを HTML に挿入します。このアプリの CSP（`script-src 'self'`）が読み込みをブロックするため、ページビュー計測は送信されません。開発者ツールに CSP 違反が 1 件表示されますが、変換処理には影響しません。
 - `public/_headers` で次のヘッダーを配信します: CSP（`wasm-unsafe-eval` とローカル WASM 読み込み用の `data:` を含む）、`X-Content-Type-Options: nosniff`、`Referrer-Policy: no-referrer`、`X-Frame-Options: DENY`、`Permissions-Policy`。
 - CSP により、このアプリのコード以外のスクリプトや外部への `connect` は実行できません。
 
@@ -148,7 +157,6 @@ Pages プロジェクト名は `mp3-mid-psg-converter`、本番URLは <https://m
 - ファイルサイズは 100 MiB、入力は最長 600 秒。既定の変換範囲は 30 秒です。長い音源はブラウザのメモリと処理時間に影響します。
 - 採譜はヒューリスティックです。主旋律とベースは単旋律を前提に Viterbi で追跡し、伴奏はコード推定から生成します。ボーカル分離（Demucs 等）、pYIN、Basic Pitch、AI モデルは使いません。
 - 打楽器検出はキック / スネア / ハットの 3 種に限定した簡易検出です。
-- カスタムドメインは未設定です。Pages の既定 URL のみ有効です。
 
 ## ライセンス
 
