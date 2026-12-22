@@ -84,7 +84,7 @@ src/
 
 ## ローカル開発
 
-Node.js 20.19 以上が必要です。
+Node.js 22.12 以上が必要です（Vitest 5 の要件。Node 24 も利用可）。
 
 ```bash
 npm install
